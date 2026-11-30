@@ -1,4 +1,4 @@
-package fr.coursspring.activite1;
+package fr.coursspring.livresque;
 
 import org.springframework.boot.builder.SpringApplicationBuilder;
 import org.springframework.boot.web.servlet.support.SpringBootServletInitializer;
@@ -7,7 +7,7 @@ public class ServletInitializer extends SpringBootServletInitializer {
 
 	@Override
 	protected SpringApplicationBuilder configure(SpringApplicationBuilder application) {
-		return application.sources(Activite1Application.class);
+		return application.sources(LivresqueApplication.class);
 	}
 
 }

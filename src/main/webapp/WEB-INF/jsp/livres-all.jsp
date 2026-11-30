@@ -1,7 +1,7 @@
 <%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
 
 <%@ page import="java.util.Collection" %>
-<%@ page import="fr.coursspring.activite1.livres.LivreModel" %>
+<%@ page import="fr.coursspring.livresque.livres.LivreModel" %>
 <%@ page import="org.springframework.web.bind.annotation.RequestMapping" %>
 
 <!DOCTYPE html>

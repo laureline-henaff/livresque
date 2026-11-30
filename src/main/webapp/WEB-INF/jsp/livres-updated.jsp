@@ -1,7 +1,7 @@
 <%@ page language="java" contentType="text/html; charset=ISO-8859-1" pageEncoding="ISO-8859-1"%>
 
 <%@ page import="java.util.Collection" %>
-<%@ page import="fr.coursspring.activite1.livres.LivreModel" %>
+<%@ page import="fr.coursspring.livresque.livres.LivreModel" %>
 
 <!DOCTYPE html>
 <html>

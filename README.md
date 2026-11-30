@@ -47,8 +47,8 @@ Puis déployez `target/livresque-0.0.1-SNAPSHOT.war` sur un serveur Tomcat 10 ou
 ## Structure
 
 ```
-src/main/java/fr/coursspring/activite1/
-├── Activite1Application.java   # point d'entrée Spring Boot
+src/main/java/fr/coursspring/livresque/
+├── LivresqueApplication.java   # point d'entrée Spring Boot
 ├── ServletInitializer.java     # déploiement en WAR
 └── livres/
     ├── LivreModel.java         # modèle : id, titre, langue

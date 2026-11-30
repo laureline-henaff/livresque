@@ -1,4 +1,4 @@
-package fr.coursspring.activite1.livres;
+package fr.coursspring.livresque.livres;
 
 import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.servlet.ModelAndView;
