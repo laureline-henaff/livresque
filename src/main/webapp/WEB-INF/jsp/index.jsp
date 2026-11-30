@@ -4,7 +4,7 @@
 <html>
 <head>
 <meta charset="UTF-8">
-<title>JSP - Activité 1 - Index</title>
+<title>livresque - Index</title>
 <link href="css/style.css" rel="stylesheet" />
 </head>
 <body>

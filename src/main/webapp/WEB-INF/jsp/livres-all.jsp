@@ -9,7 +9,7 @@
 <head>
 <meta charset="UTF-8">
 <link href="css/style.css" rel="stylesheet" />
-<title>JSP - Activité 1 - Livres</title>
+<title>livresque - Livres</title>
 </head>
 <body>
 <a href="index" style="text-decoration: none; color: black;">Accueil</a><br /><br />
