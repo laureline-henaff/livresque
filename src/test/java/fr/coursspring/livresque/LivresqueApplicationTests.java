@@ -1,10 +1,10 @@
-package fr.coursspring.activite1;
+package fr.coursspring.livresque;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class Activite1ApplicationTests {
+class LivresqueApplicationTests {
 
 	@Test
 	void contextLoads() {

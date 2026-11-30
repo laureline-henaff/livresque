@@ -1,8 +1,8 @@
-package fr.coursspring.activite1.livres;
+package fr.coursspring.livresque.livres;
 
 import java.util.Collection;
 import java.util.HashMap;
-import fr.coursspring.activite1.livres.LivreModel;
+import fr.coursspring.livresque.livres.LivreModel;
 
 public class LivreRepository {
 

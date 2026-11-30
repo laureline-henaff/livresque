@@ -4,7 +4,7 @@
 <html>
   <head>
     <meta charset="ISO-8859-1">
-    <title>JSP - Activité 1 - Création de livres</title>
+    <title>livresque - Création de livres</title>
   </head>
   <body>
     <a href="../livres" style="text-decoration: none; color: black;">Retour à la liste des livres</a><br /><br />

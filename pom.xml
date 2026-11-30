@@ -9,11 +9,11 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>fr.coursspring</groupId>
-	<artifactId>activite1</artifactId>
+	<artifactId>livresque</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<packaging>war</packaging>
-	<name>activite1</name>
-	<description>Projet Spring Boot - Livres</description>
+	<name>livresque</name>
+	<description>livresque - gestion de livres avec Spring Boot</description>
 	<properties>
 		<java.version>17</java.version>
 	</properties>

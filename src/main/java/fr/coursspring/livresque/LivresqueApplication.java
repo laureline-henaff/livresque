@@ -1,13 +1,13 @@
-package fr.coursspring.activite1;
+package fr.coursspring.livresque;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class Activite1Application {
+public class LivresqueApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(Activite1Application.class, args);
+		SpringApplication.run(LivresqueApplication.class, args);
 	}
 
 }

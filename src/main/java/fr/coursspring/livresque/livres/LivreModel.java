@@ -1,4 +1,4 @@
-package fr.coursspring.activite1.livres;
+package fr.coursspring.livresque.livres;
 
 public class LivreModel {
   private int id;
