@@ -1,33 +1,58 @@
-<%@ page language="java" contentType="text/html; charset=ISO-8859-1" pageEncoding="ISO-8859-1"%>
-      
-<!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="ISO-8859-1">
-    <title>livresque - Formulaire</title>
-  </head>
-  <body>
-    <a href="../livres" style="text-decoration: none; color: black;">Retour à la liste des livres</a><br /><br />
-    <%
-      String id = request.getParameter("id");
-      if (id == null || id.isEmpty()) //Création
+<%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
+<%
+  String id = request.getParameter("id");
+  boolean creation = (id == null || id.isEmpty());
+  String titrePage = "Formulaire";
+  String menuActif = creation ? "ajout" : "livres";
+%>
+<%@ include file="entete.jspf" %>
+    <p><a class="btn btn-ghost btn-sm" href="<%= base %>/livres"><%= icone("retour") %> Retour Ã  la liste des livres</a></p>
+
+    <div class="page-header">
+      <div>
+        <span class="eyebrow"><%= creation ? "Nouveau livre" : "Livre nÂ° " + e(id) %></span>
+        <h1 class="page-title"><%= creation ? "Ajouter un livre" : "Modifier le livre" %></h1>
+      </div>
+    </div>
+
+    <div class="card" style="max-width: 560px;">
+      <div class="card-body">
+<%
+      if (creation) //CrÃ©ation
       {
-        out.print("<form method='post' action='livres'>");
-        out.print("Titre : <input type='text' name='titre' /><br><br>");
-        out.print("Langue : <input type='text' name='langue' /><br><br>");
-        out.print("<input type='submit' value='Créer' />");
-        out.print("</form>");
+%>
+        <form class="form-stack" method="post" action="<%= base %>/livres">
+          <div class="field">
+            <label for="titre">Titre</label>
+            <input class="input" type="text" name="titre" id="titre" required autofocus />
+          </div>
+          <div class="field">
+            <label for="langue">Langue</label>
+            <input class="input" type="text" name="langue" id="langue" placeholder="Par exemple : FranÃ§ais" required />
+          </div>
+          <button type="submit" class="btn btn-primary"><%= icone("plus") %> CrÃ©er</button>
+        </form>
+<%
       }
-      else //mise à jour
+      else //mise Ã  jour
       {
         String titre = request.getParameter("titre");
         String langue = request.getParameter("langue");
-        out.print("<form method='post' action='livres-put/" + id +"'>");
-        out.print("Titre : <input type='text' name='titre' value='"+ titre + "' /><br><br>");
-        out.print("Langue : <input type='text' name='langue' value='" + langue + "' /><br><br>");
-        out.print("<input type='submit' value='Modifier' />");
-        out.print("</form>");
+%>
+        <form class="form-stack" method="post" action="<%= base %>/livres-put/<%= e(id) %>">
+          <div class="field">
+            <label for="titre">Titre</label>
+            <input class="input" type="text" name="titre" id="titre" value="<%= e(titre) %>" required autofocus />
+          </div>
+          <div class="field">
+            <label for="langue">Langue</label>
+            <input class="input" type="text" name="langue" id="langue" value="<%= e(langue) %>" required />
+          </div>
+          <button type="submit" class="btn btn-primary"><%= icone("crayon") %> Modifier</button>
+        </form>
+<%
       }
-    %>
-  </body>
-</html>
+%>
+      </div>
+    </div>
+<%@ include file="pied.jspf" %>

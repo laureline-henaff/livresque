@@ -1,18 +1,22 @@
-<%@ page language="java" contentType="text/html; charset=ISO-8859-1" pageEncoding="ISO-8859-1"%>
+<%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
 
-<%@ page import="java.util.Collection" %>
 <%@ page import="fr.coursspring.livresque.livres.LivreModel" %>
 
-<!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="ISO-8859-1">
-    <title>livresque - Mise à jour de livres</title>
-  </head>
-  <body>
-    <a href="../livres" style="text-decoration: none; color: black;">Retour à la liste des livres</a><br /><br />
-    Le livre a été mis à jour ! <br /><br>
-    Nouvel enregistrement : <br><br>   
-    ${livre.toString()} <br />
-  </body>
-</html>
+<%
+  String titrePage = "Mise Ã  jour de livres";
+  String menuActif = "livres";
+  LivreModel livre = (LivreModel)request.getAttribute("livre");
+%>
+<%@ include file="entete.jspf" %>
+    <div class="page-header">
+      <div>
+        <span class="eyebrow">Mise Ã  jour</span>
+        <h1 class="page-title">Livre mis Ã  jour</h1>
+      </div>
+    </div>
+
+    <div class="alert"><%= icone("valide") %><div>Le livre a Ã©tÃ© mis Ã  jour ! Nouvel enregistrement :</div></div>
+<%@ include file="fiche.jspf" %>
+
+    <p style="margin-top: 1.5rem;"><a class="btn btn-primary" href="<%= base %>/livres"><%= icone("liste") %> Retour Ã  la liste des livres</a></p>
+<%@ include file="pied.jspf" %>

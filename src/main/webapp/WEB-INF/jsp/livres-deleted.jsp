@@ -1,16 +1,25 @@
-<%@ page language="java" contentType="text/html; charset=ISO-8859-1" pageEncoding="ISO-8859-1"%>
+<%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
 
-<%@ page import="java.util.Collection" %>
 <%@ page import="fr.coursspring.livresque.livres.LivreModel" %>
-      
-<!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="ISO-8859-1">
-    <title>livresque - Suppression de livres</title>
-  </head>
-  <body>
-    <a href="../livres" style="text-decoration: none; color: black;">Retour � la liste des livres</a><br /><br />
-    Le livre ${livre.getTitre()} a �t� effac� ! <br />
-  </body>
-</html>
+
+<%
+  String titrePage = "Suppression de livres";
+  String menuActif = "livres";
+  LivreModel livre = (LivreModel)request.getAttribute("livre");
+%>
+<%@ include file="entete.jspf" %>
+    <div class="page-header">
+      <div>
+        <span class="eyebrow">Suppression</span>
+        <h1 class="page-title">Livre effacé</h1>
+      </div>
+    </div>
+
+<% if (livre != null) { %>
+    <div class="alert"><%= icone("valide") %><div>Le livre <strong><%= e(livre.getTitre()) %></strong> a été effacé !</div></div>
+<% } else { %>
+    <div class="alert alert-error"><%= icone("vide") %><div>Ce livre n'existait pas ou a déjà été effacé.</div></div>
+<% } %>
+
+    <p><a class="btn btn-primary" href="<%= base %>/livres"><%= icone("liste") %> Retour à la liste des livres</a></p>
+<%@ include file="pied.jspf" %>

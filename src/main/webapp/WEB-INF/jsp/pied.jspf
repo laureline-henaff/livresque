@@ -1,0 +1,5 @@
+<%@ page pageEncoding="UTF-8" %>
+  </main>
+  <footer class="footer"><span class="hand">livresque</span> · une petite bibliothèque en ligne</footer>
+</body>
+</html>
