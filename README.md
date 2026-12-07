@@ -12,6 +12,8 @@ _Laureline_
 - Modifier le titre et la langue d'un livre
 - Supprimer un livre
 
+L'interface a une barre de navigation commune, des tableaux et des fiches mis en forme, une confirmation avant suppression et une mise en page adaptée aux téléphones.
+
 Les données sont gardées en mémoire (`HashMap`) et démarrent avec cinq livres : *Les chevaliers d'Emeraude*, *Harry Potter*, *Blade Runner*, *Dracula* et *Terrienne*. Les modifications sont perdues au redémarrage.
 
 ## Stack
@@ -55,5 +57,7 @@ src/main/java/fr/coursspring/livresque/
     ├── LivreRepository.java    # stockage en mémoire + opérations CRUD
     └── LivreController.java    # routes et vues
 src/main/webapp/WEB-INF/jsp/    # vues JSP (liste, détail, formulaire, confirmations)
+                                #   entete.jspf / pied.jspf : haut et bas de page communs
+                                #   fiche.jspf : fiche d'un livre
 src/main/resources/static/css/  # feuille de style + police SimpleHandmade
 ```

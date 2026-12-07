@@ -1,13 +1,18 @@
-<%@ page language="java" contentType="text/html; charset=ISO-8859-1" pageEncoding="ISO-8859-1"%>
+<%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
 
-<!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="ISO-8859-1">
-    <title>livresque - Création de livres</title>
-  </head>
-  <body>
-    <a href="../livres" style="text-decoration: none; color: black;">Retour à la liste des livres</a><br /><br />
-    Le livre ${livre.getTitre()} a été ajouté ! <br />
-  </body>
-</html>
+<% String titrePage = "CrÃ©ation de livres"; String menuActif = "livres"; %>
+<%@ include file="entete.jspf" %>
+    <div class="page-header">
+      <div>
+        <span class="eyebrow">CrÃ©ation</span>
+        <h1 class="page-title">Livre ajoutÃ©</h1>
+      </div>
+    </div>
+
+    <div class="alert"><%= icone("valide") %><div>Le livre <strong><%= e(request.getParameter("titre")) %></strong> a Ã©tÃ© ajoutÃ© !</div></div>
+
+    <p>
+      <a class="btn btn-primary" href="<%= base %>/livres"><%= icone("liste") %> Retour Ã  la liste des livres</a>
+      <a class="btn btn-ghost" href="<%= base %>/livres-form"><%= icone("plus") %> Ajouter un autre livre</a>
+    </p>
+<%@ include file="pied.jspf" %>
