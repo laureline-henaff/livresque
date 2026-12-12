@@ -18,7 +18,7 @@ Les données sont gardées en mémoire (`HashMap`) et démarrent avec cinq livre
 
 ## Stack
 
-- Java 21
+- Java 25
 - Spring Boot 4.2.0 (Spring Web MVC)
 - Vues JSP
 - Maven (wrapper `mvnw` fourni)
