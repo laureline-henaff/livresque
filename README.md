@@ -19,7 +19,7 @@ Les données sont gardées en mémoire (`HashMap`) et démarrent avec cinq livre
 ## Stack
 
 - Java 17
-- Spring Boot 3.0.4 (Spring Web MVC)
+- Spring Boot 4.2.0 (Spring Web MVC)
 - Vues JSP
 - Maven (wrapper `mvnw` fourni)
 - Packaging WAR
@@ -44,7 +44,7 @@ Générez le WAR :
 ./mvnw clean package
 ```
 
-Puis déployez `target/livresque-0.0.1-SNAPSHOT.war` sur un serveur Tomcat 10 ou plus récent (Jakarta EE, nécessaire pour Spring Boot 3).
+Puis déployez `target/livresque-0.0.1-SNAPSHOT.war` sur un serveur Tomcat 11 (Jakarta Servlet 6.1), conformément aux [prérequis de Spring Boot](https://docs.spring.io/spring-boot/4.2/system-requirements.html).
 
 ## Structure
 
